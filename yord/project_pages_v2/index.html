@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <title>AI Experience Center — YORD</title>
+  <script>
+    // Měřítko obsahu (S) podle šířky okna — stejné body jako ve v1, nastaveno před vykreslením
+    (function () {
+      var P = [[1280, .875], [1440, 1], [1680, 1.125], [1920, 1.25], [2560, 1.375]];
+      function scale(w) {
+        if (w <= P[0][0]) return P[0][1];
+        for (var i = 1; i < P.length; i++) {
+          if (w <= P[i][0]) {
+            var a = P[i - 1], b = P[i];
+            return a[1] + (b[1] - a[1]) * (w - a[0]) / (b[0] - a[0]);
+          }
+        }
+        return P[P.length - 1][1];
+      }
+      function set() {
+        var w = document.documentElement.clientWidth || window.innerWidth;
+        document.documentElement.style.setProperty('--s', scale(w));
+      }
+      set();
+      window.addEventListener('resize', set);
+      if ('ResizeObserver' in window) new ResizeObserver(set).observe(document.documentElement);
+      document.addEventListener('DOMContentLoaded', set);
+    })();
+  </script>
+  <link rel="preload" href="/yord/project_pages_v2/assets/fonts/ArcaMajora3-Bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/yord/project_pages_v2/assets/fonts/ArcaMajora3-Heavy.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/yord/project_pages_v2/style.css?v=6">
+</head>
+<body>
+<main class="page">
+  <nav class="nav" aria-label="Main">
+    <a class="nav__logo" href="#" aria-label="YORD"><img src="/yord/project_pages_v2/assets/img/logo.webp" alt="YORD"></a>
+    <a class="nav__item" href="#">Industries</a>
+    <a class="nav__item" href="#">AI/XR Case Studies</a>
+    <a class="nav__item" href="#">What We Build</a>
+    <a class="nav__item" href="#">About Us</a>
+    <a class="nav__cta" href="#contact">Contact Us</a>
+  </nav>
+
+  <!-- A · Hero -->
+  <section class="sec hero" style="--H:1163">
+    <div class="wrap">
+
+
+      <h1 class="a t ar nw c-w" data-r="chars" data-d="0.15" style="--x:120;--y:152;--fs:105;--lh:130">AI EXPERIENCE CENTER</h1>
+      <p class="a t ar nw c-lg" data-r="rise" data-d="0.55" style="--x:120;--y:294;--fs:30;--lh:37">Where AI writes the campaign live.</p>
+      <a class="a btn" href="#contact" data-r="rise" data-d="0.65" style="--x:1076;--y:288;--w:244;--h:48"><span>Plan your center</span></a>
+
+      <!-- M01 · smyčka -->
+      <video class="loop a img round" src="/yord/project_pages_v2/assets/video/m01.mp4" poster="/yord/project_pages_v2/assets/img/m01.webp" muted loop playsinline autoplay preload="auto" aria-label="Visitors in the AI Experience Center in Miami" data-r="clip-up" data-d="0.35" style="--x:120;--y:379;--w:1200;--h:600;--rad:32"></video>
+
+      <div class="a rot sticker" data-r="sticker" data-d="1.15" data-speed="-0.06" data-shine style="--x:1130;--y:799;--w:230;--h:120;--rot:7">
+        <p class="a t ar nw" data-count style="--x:24;--y:12;--fs:48;--lh:60">1,500+</p>
+        <p class="a t jb ls10 up nw" style="--x:24;--y:72;--fs:13;--lh:19">visitors engaged</p>
+      </div>
+
+      <!-- M02 · smyčka -->
+      <video class="loop a img rot round" src="/yord/project_pages_v2/assets/video/m02.mp4" poster="/yord/project_pages_v2/assets/img/m02.webp" muted loop playsinline autoplay preload="metadata" aria-label="Visitor reacting to the experience" data-r="deal" data-d="0.95" data-speed="0.05" style="--dx:-160;--dy:60;--dr:-16;--x:60;--y:579;--w:240;--h:300;--rot:-5;--rad:24"></video>
+
+      <dl class="facts">
+        <div class="a fact" data-r="rise" data-d="1.25" style="--x:120;--y:1011;--w:203;--h:72"><dt class="a t" style="--x:19;--y:13">Client</dt><dd class="a t" style="--x:19;--y:33">AI Digital</dd></div>
+        <div class="a fact" data-r="rise" data-d="1.33" style="--x:339;--y:1011;--w:405;--h:72"><dt class="a t" style="--x:19;--y:13">What we did</dt><dd class="a t" style="--x:19;--y:33">Concept, Design, Development, Install</dd></div>
+        <div class="a fact" data-r="rise" data-d="1.41" style="--x:760;--y:1011;--w:323;--h:72"><dt class="a t" style="--x:19;--y:13">Technology</dt><dd class="a t" style="--x:19;--y:33">AI, Interactive installations</dd></div>
+        <div class="a fact" data-r="rise" data-d="1.49" style="--x:1099;--y:1011;--w:221;--h:72"><dt class="a t" style="--x:19;--y:13">Location</dt><dd class="a t" style="--x:19;--y:33">Miami, USA</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- B · Projekt v bento mřížce -->
+  <section class="sec bento" style="--H:1172">
+    <div class="wrap">
+      <p class="a t eyebrow" data-r="rise" style="--x:120;--y:80">The project</p>
+
+      <div class="a card" data-r="pop" data-tilt="3" style="--x:120;--y:124;--w:792;--h:400">
+        <p class="a t ar c-w" data-words style="--x:40;--y:40;--w:712;--fs:34;--lh:44.2">Built for AI Digital in Miami, this interactive experience center lets visitors create <span class="pink nw">AI-generated marketing campaigns</span> and explore them across virtual billboards, games, videos, and media planning simulations.</p>
+      </div>
+
+      <div class="a card card--pink" data-r="pop" data-tilt data-shine style="--x:928;--y:124;--w:392;--h:400">
+        <p class="a t ar nw" data-count style="--x:40;--y:165;--fs:99;--lh:123">1,500+</p>
+        <p class="a t card-label" style="--x:40;--y:304">Visitors engaged</p>
+        <p class="a t card-note" style="--x:40;--y:332;--w:328">in the first months of operation</p>
+      </div>
+
+      <div class="a card" data-r="pop" data-tilt style="--x:120;--y:540;--w:392;--h:400">
+        <p class="a t ar nw c-p" data-count style="--x:40;--y:114;--fs:140;--lh:174">6</p>
+        <p class="a t card-label" style="--x:40;--y:304">Interactive experiences</p>
+        <p class="a t card-note c-lg" style="--x:40;--y:332;--w:328">billboards, games, video, media planning</p>
+      </div>
+
+      <!-- M03 · smyčka -->
+      <video class="loop a img round" src="/yord/project_pages_v2/assets/video/m03.mp4" poster="/yord/project_pages_v2/assets/img/m03.webp" muted loop playsinline autoplay preload="metadata" aria-label="Visitor at the kiosk" data-r="pop" style="--x:524;--y:540;--w:392;--h:400;--rad:32"></video>
+
+      <div class="a card" data-r="pop" data-tilt style="--x:928;--y:540;--w:392;--h:400">
+        <p class="a t ar nw c-p" data-count style="--x:40;--y:114;--fs:140;--lh:174">92%</p>
+        <p class="a t card-label" style="--x:40;--y:304">Positive feedback</p>
+        <p class="a t card-note c-lg" style="--x:40;--y:332;--w:328">from visitors and AI Digital clients</p>
+      </div>
+
+      <div class="a card card--cta" data-r="pop" data-tilt="2" style="--x:120;--y:956;--w:1200;--h:136">
+        <p class="a t ar nw" style="--x:40;--y:44;--fs:40;--lh:50">Want one for your brand?</p>
+        <a class="a btn" href="#contact" style="--x:1000;--y:42;--w:160;--h:48"><span>Let’s talk</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- C · Film a náhledy kapitol -->
+  <section class="sec film" style="--H:1000">
+    <!-- M04 · náhled filmu, video se otevře v lightboxu -->
+    <img class="bleed img" src="/yord/project_pages_v2/assets/img/m04.webp" alt="AI Experience Center film" data-speed="0.08" style="top:0;height:100%">
+    <div class="bleed film__shade"></div>
+    <div class="wrap">
+      <button class="a play" type="button" aria-label="Play the film" data-video="/yord/project_pages_v2/assets/video/m04.mp4" data-poster="/yord/project_pages_v2/assets/img/m04.webp" data-r="circle" style="--x:672;--y:452;--w:96;--h:96">
+        <svg class="a" viewBox="0 0 24.19 26.88" style="--x:39.4;--y:34.6;--w:24.2;--h:26.9" aria-hidden="true"><path d="M0 0L24.19 13.44L0 26.88Z"/></svg>
+      </button>
+
+      <h2 class="a t ar nw" data-r="words" style="--x:120;--y:700;--fs:64;--lh:79">The film</h2>
+
+      <nav aria-label="Chapters">
+        <a class="a chapter-link" href="#brief" data-r="rise" style="--x:120;--y:800;--w:186.67"><span class="thumb-wrap"><img class="thumb" src="/yord/project_pages_v2/assets/img/m05.webp" alt=""></span><span>01  Brief</span></a>
+        <a class="a chapter-link" href="#concept" data-r="rise" style="--x:322.67;--y:800;--w:186.67"><span class="thumb-wrap"><img class="thumb" src="/yord/project_pages_v2/assets/img/m06.webp" alt=""></span><span>02  Concept</span></a>
+        <a class="a chapter-link c-p" href="#build" data-r="rise" style="--x:525.33;--y:800;--w:186.67"><span class="thumb-wrap"><img class="thumb" src="/yord/project_pages_v2/assets/img/m07.webp" alt=""></span><span>03  Build</span></a>
+        <a class="a chapter-link" href="#install" data-r="rise" style="--x:728;--y:800;--w:186.67"><span class="thumb-wrap"><img class="thumb" src="/yord/project_pages_v2/assets/img/m08.webp" alt=""></span><span>04  Install</span></a>
+        <a class="a chapter-link" href="#launch" data-r="rise" style="--x:930.67;--y:800;--w:186.67"><span class="thumb-wrap"><img class="thumb" src="/yord/project_pages_v2/assets/img/m09.webp" alt=""></span><span>05  Launch</span></a>
+        <a class="a chapter-link" href="#buzz" data-r="rise" style="--x:1133.33;--y:800;--w:186.67"><span class="thumb-wrap"><img class="thumb" src="/yord/project_pages_v2/assets/img/m10.webp" alt=""></span><span>06  Buzz</span></a>
+      </nav>
+    </div>
+  </section>
+
+  <!-- D · Kapitoly -->
+  <!-- 01 Brief -->
+  <section class="sec ch" id="brief" style="--H:820">
+    <div class="wrap">
+      <p class="a t giant" aria-hidden="true" data-r="fade" data-drift="1" style="--x:40;--y:40;--fs:461;--lh:572;color:var(--ghost-dark)">BRIEF</p>
+      <p class="a t eyebrow" data-r="rise" style="--x:120;--y:260">01  —  The brief</p>
+      <h2 data-r="words" class="a t lead c-w" style="--x:120;--y:300;--w:400">AI Digital wanted its Miami office to sell the future of advertising, not talk about it.</h2>
+      <!-- M11 · AI vizualizace -->
+      <video class="loop a img rot round shadow" src="/yord/project_pages_v2/assets/video/m11.mp4" poster="/yord/project_pages_v2/assets/img/m11-poster.webp" muted loop playsinline autoplay preload="none" aria-label="AI visualisation of the experience center" data-r="deal" data-speed="-0.04" style="--dx:220;--dy:80;--dr:-8;--x:608.2;--y:247.6;--w:720;--h:460;--rot:-2;--rad:32"></video>
+      <!-- M12 -->
+      <img class="a img rot round shadow" src="/yord/project_pages_v2/assets/img/m12.webp" alt="AI Digital" loading="lazy" data-r="deal" data-d="0.35" data-speed="0.07" style="--dx:-120;--dy:160;--dr:14;--x:114.1;--y:550.7;--w:300;--h:180;--rot:4;--rad:24">
+    </div>
+  </section>
+
+  <!-- 02 Concept -->
+  <section class="sec ch ch--light" id="concept" style="--H:820">
+    <div class="wrap">
+      <p class="a t giant" aria-hidden="true" data-r="fade" data-drift="-1" style="--x:40;--y:20;--fs:272;--lh:337;color:var(--ghost-light)">CONCEPT</p>
+      <p class="a t eyebrow" data-r="rise" style="--x:120;--y:300">02  —  The concept</p>
+      <h2 data-r="words" class="a t lead c-b" style="--x:120;--y:340;--w:1000">Two zones, six experiences, one story: walk in as<br>a visitor, leave with your own campaign.</h2>
+      <img class="a img round" src="/yord/project_pages_v2/assets/img/m13.webp" alt="3D view of the space" loading="lazy" data-r="clip-left" style="--x:120;--y:480;--w:300;--h:280;--rad:24">
+      <img class="a img round" src="/yord/project_pages_v2/assets/img/m14.webp" alt="Green screen layout" loading="lazy" data-r="clip-left" style="--x:436;--y:480;--w:440;--h:280;--rad:24">
+      <img class="a img round" src="/yord/project_pages_v2/assets/img/m15.webp" alt="Visitor flow UI" loading="lazy" data-r="clip-left" style="--x:892;--y:480;--w:428;--h:280;--rad:24">
+    </div>
+  </section>
+
+  <!-- 03 Build -->
+  <section class="sec ch ch--build" id="build" style="--H:820">
+    <!-- M16 · AI render kokpitu přes celou šířku -->
+    <div class="bleed" data-speed="0.08"><img src="/yord/project_pages_v2/assets/img/m16.webp" alt="" loading="lazy"></div>
+    <div class="wrap">
+      <p class="a t giant" aria-hidden="true" data-r="fade" data-drift="1" style="--x:40;--y:40;--fs:450;--lh:558;color:rgba(255,255,255,.12)">BUILD</p>
+      <p class="a t eyebrow c-w" data-r="rise" style="--x:120;--y:520">03  —  The build</p>
+      <h2 data-r="words" class="a t lead c-w" style="--x:120;--y:560;--w:560">Blender, Unity and an AI pipeline that turns a prompt into<br>a campaign in seconds.</h2>
+      <img class="a img round" src="/yord/project_pages_v2/assets/img/m17b.webp" alt="App screens" loading="lazy" data-r="slide-right" style="--x:980;--y:120;--w:340;--h:196;--rad:24">
+      <video class="loop a img round" src="/yord/project_pages_v2/assets/video/m17c.mp4" poster="/yord/project_pages_v2/assets/img/m17c-poster.webp" muted loop playsinline autoplay preload="none" aria-label="Unity editor" data-r="slide-right" style="--x:980;--y:332;--w:340;--h:196;--rad:24"></video>
+      <!-- M17 · GIF (zatím fotka) -->
+      <img class="a img round" src="/yord/project_pages_v2/assets/img/m17.webp" alt="AI pipeline UI" loading="lazy" data-r="slide-right" style="--x:980;--y:544;--w:340;--h:196;--rad:24">
+    </div>
+  </section>
+
+  <!-- 04 Install -->
+  <section class="sec ch ch--light" id="install" style="--H:820">
+    <div class="wrap">
+      <p class="a t giant" aria-hidden="true" data-r="fade" data-drift="-1" style="--x:40;--y:40;--fs:337;--lh:418;color:var(--ghost-light)">INSTALL</p>
+      <p class="a t eyebrow" data-r="rise" style="--x:940;--y:260">04  —  The install</p>
+      <h2 data-r="words" class="a t lead c-b" style="--x:940;--y:300;--w:380">Screens, cables and long nights on site in Miami.</h2>
+      <p class="a t ar nw c-p" data-count style="--x:940;--y:480;--fs:140;--lh:174">24</p>
+      <p class="a t card-label c-b" data-r="rise" style="--x:940;--y:640">screens mounted</p>
+      <img class="a img rot round shadow" src="/yord/project_pages_v2/assets/img/m18a.webp" alt="Install behind the scenes" loading="lazy" data-r="deal" data-d="0.1" data-speed="0.05" style="--dx:-260;--dy:140;--dr:-12;--x:120;--y:300;--w:280;--h:373;--rot:-3;--rad:24">
+      <img class="a img rot round shadow" src="/yord/project_pages_v2/assets/img/m18b.webp" alt="Install behind the scenes" loading="lazy" data-r="deal" data-d="0.3" data-speed="-0.03" style="--dx:0;--dy:-200;--dr:10;--x:432;--y:262;--w:360;--h:270;--rot:2;--rad:24">
+      <img class="a img rot round shadow" src="/yord/project_pages_v2/assets/img/m18d.webp" alt="Install behind the scenes" loading="lazy" data-r="deal" data-d="0.5" data-speed="0.06" style="--dx:-120;--dy:220;--dr:-10;--x:420;--y:524;--w:300;--h:225;--rot:-3;--rad:24">
+      <img class="a img rot round shadow" src="/yord/project_pages_v2/assets/img/m18c.webp" alt="Install behind the scenes" loading="lazy" data-r="deal" data-d="0.7" data-speed="-0.05" style="--dx:200;--dy:200;--dr:14;--x:704;--y:480;--w:196;--h:245;--rot:4;--rad:24">
+    </div>
+  </section>
+
+  <!-- 05 Launch -->
+  <section class="sec ch ch--pink" id="launch" style="--H:820">
+    <div class="wrap">
+      <p class="a t giant" aria-hidden="true" data-r="fade" data-drift="1" style="--x:40;--y:40;--fs:321;--lh:398;color:rgba(255,255,255,.18)">LAUNCH</p>
+      <p class="a t eyebrow c-w" data-r="rise" style="--x:120;--y:260">05  —  The launch</p>
+      <h2 data-r="words" class="a t lead c-pure" style="--x:120;--y:300;--w:420">Opening night: AI Digital clients made their first campaign in minutes.</h2>
+      <!-- M19 · GIF (zatím fotka) -->
+      <video class="loop a img round" src="/yord/project_pages_v2/assets/video/m19.mp4" poster="/yord/project_pages_v2/assets/img/m19-poster.webp" muted loop playsinline autoplay preload="none" aria-label="Opening night highlights" data-r="clip-x" style="--x:600;--y:260;--w:720;--h:304;--rad:24"></video>
+      <img class="a img round" src="/yord/project_pages_v2/assets/img/m20.webp" alt="Client speech" loading="lazy" data-r="pop" style="--x:600;--y:580;--w:229.33;--h:160;--rad:24">
+      <img class="a img round" src="/yord/project_pages_v2/assets/img/m21.webp" alt="Guests at the table" loading="lazy" data-r="pop" style="--x:845.33;--y:580;--w:229.33;--h:160;--rad:24">
+      <img class="a img round" src="/yord/project_pages_v2/assets/img/m22.webp" alt="Guests reacting" loading="lazy" data-r="pop" style="--x:1090.67;--y:580;--w:229.33;--h:160;--rad:24">
+    </div>
+  </section>
+
+  <!-- 06 Buzz -->
+  <section class="sec ch" id="buzz" style="--H:820">
+    <div class="wrap">
+      <p class="a t giant" aria-hidden="true" data-r="fade" data-drift="-1" style="--x:40;--y:40;--fs:470;--lh:583;color:var(--ghost-dark)">BUZZ</p>
+      <p class="a t eyebrow" data-r="rise" style="--x:120;--y:280">06  —  The buzz</p>
+      <h2 data-r="words" class="a t lead c-w" style="--x:120;--y:320;--w:1000">From Miami to Prague, the press noticed.</h2>
+      <img class="a img round" src="/yord/project_pages_v2/assets/img/m23.webp" alt="Press article" loading="lazy" data-r="fan" style="--fx:456;--fr:-14;--x:120;--y:440;--w:288;--h:320;--rad:20">
+      <img class="a img round" src="/yord/project_pages_v2/assets/img/m24.webp" alt="Press article" loading="lazy" data-r="fan" style="--fx:152;--fr:-5;--x:424;--y:440;--w:288;--h:320;--rad:20">
+      <img class="a img round" src="/yord/project_pages_v2/assets/img/m25.webp" alt="Press article" loading="lazy" data-r="fan" style="--fx:-152;--fr:5;--x:728;--y:440;--w:288;--h:320;--rad:20">
+      <img class="a img img--top round" src="/yord/project_pages_v2/assets/img/m26.webp" alt="Press article" loading="lazy" data-r="fan" style="--fx:-456;--fr:14;--x:1032;--y:440;--w:288;--h:320;--rad:20">
+    </div>
+  </section>
+
+  <!-- E · Čísla -->
+  <section class="sec proof" style="--H:1180">
+    <div class="wrap">
+      <h2 class="a t ar nw" data-r="words" style="--x:120;--y:80;--fs:96;--lh:119">The proof</h2>
+
+      <div class="a tile tile--pink" data-r="pop" data-tilt data-shine style="--x:120;--y:240;--w:592;--h:600">
+        <p class="a t ar nw" data-count style="--x:40;--y:340;--fs:155;--lh:192">1,500+</p>
+        <p class="a t jb ls10 up" style="--x:40;--y:520;--w:500;--fs:18;--lh:26">Visitors engaged in the first months</p>
+      </div>
+      <div class="a tile" data-r="pop" data-tilt style="--x:728;--y:240;--w:288;--h:292">
+        <p class="a t ar nw c-p" data-count style="--x:40;--y:110;--fs:96;--lh:119">92%</p>
+        <p class="a t jb ls10 up" style="--x:40;--y:230;--w:208;--fs:14;--lh:20">Positive feedback</p>
+      </div>
+      <!-- M27 · fotka, M28 · smyčka -->
+      <div class="a frame round dim breathe" data-r="pop" style="--x:1032;--y:240;--w:288;--h:292;--rad:32"><img src="/yord/project_pages_v2/assets/img/m27.webp" alt="" loading="lazy"></div>
+      <div class="a frame round dim" data-r="pop" style="--x:728;--y:548;--w:288;--h:292;--rad:32"><video class="loop" src="/yord/project_pages_v2/assets/video/m28.mp4" poster="/yord/project_pages_v2/assets/img/m28-poster.webp" muted loop playsinline autoplay preload="none" aria-hidden="true"></video></div>
+      <div class="a tile" data-r="pop" data-tilt style="--x:1032;--y:548;--w:288;--h:292">
+        <p class="a t ar nw c-p" data-count style="--x:40;--y:110;--fs:96;--lh:119">6</p>
+        <p class="a t jb ls10 up" style="--x:40;--y:230;--w:208;--fs:14;--lh:20">Interactive experiences</p>
+      </div>
+
+      <div class="a tile" data-r="pop" data-tilt style="--x:120;--y:856;--w:288;--h:240">
+        <p class="a t ar nw c-p" data-count style="--x:40;--y:72;--fs:62;--lh:77">3,200+</p>
+        <p class="a t jb ls10 up" style="--x:40;--y:170;--w:228;--fs:13;--lh:19">AI campaigns generated</p>
+      </div>
+      <div class="a tile" data-r="pop" data-tilt style="--x:424;--y:856;--w:288;--h:240">
+        <p class="a t ar nw c-p" data-count style="--x:40;--y:72;--fs:62;--lh:77">18 min</p>
+        <p class="a t jb ls10 up" style="--x:40;--y:170;--w:228;--fs:13;--lh:19">Average visit length</p>
+      </div>
+      <div class="a tile" data-r="pop" data-tilt style="--x:728;--y:856;--w:288;--h:240">
+        <p class="a t ar nw c-p" data-count style="--x:40;--y:72;--fs:62;--lh:77">12</p>
+        <p class="a t jb ls10 up" style="--x:40;--y:170;--w:228;--fs:13;--lh:19">Press articles</p>
+      </div>
+      <div class="a tile" data-r="pop" data-tilt style="--x:1032;--y:856;--w:288;--h:240">
+        <p class="a t ar nw c-p" data-count style="--x:40;--y:72;--fs:62;--lh:77">90</p>
+        <p class="a t jb ls10 up" style="--x:40;--y:170;--w:228;--fs:13;--lh:19">Days from kickoff to opening</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- F · Slova klienta -->
+  <section class="sec quote" style="--H:923">
+    <div class="wrap">
+      <p class="a t hv nw words" aria-hidden="true" data-r="fade" data-drift="1" style="--x:40;--y:180;--fs:154;--lh:191">CLIENT’S WORDS</p>
+      <!-- M29 · náhled videa, video se otevře v lightboxu -->
+      <div class="a frame round breathe" data-r="circle" style="--x:540;--y:140;--w:360;--h:360;--rad:180">
+        <img src="/yord/project_pages_v2/assets/img/m29.webp" alt="Mary Gabrielyan, COO at AI Digital" loading="lazy">
+        <button class="a play" type="button" aria-label="Play the client video" data-video="/yord/project_pages_v2/assets/video/m29.mp4" data-poster="/yord/project_pages_v2/assets/img/m29.webp" data-r="circle" data-d="0.5" style="--x:135;--y:135;--w:90;--h:90">
+          <svg class="a" viewBox="0 0 22.68 25.2" style="--x:36.9;--y:32.4;--w:22.7;--h:25.2" aria-hidden="true"><path d="M0 0L22.68 12.6L0 25.2Z"/></svg>
+        </button>
+      </div>
+      <blockquote class="a t ar center c-w" data-words style="--x:220;--y:580;--w:1000;--fs:40;--lh:50">“YORD helped us transform our vision into an experience that makes complex marketing technologies easy to understand”</blockquote>
+      <p class="a t jb ls10 up pre center c-p" data-r="rise" style="--x:0;--y:770;--w:1440;--fs:16;--lh:23">Mary Gabrielyan  ·  COO at AI Digital</p>
+    </div>
+  </section>
+
+  <!-- G · Let’s build yours, formulář a další projekty -->
+  <section class="sec contact" id="contact" style="--H:1986">
+    <div class="wrap">
+      <h2 class="a t ar nw" data-r="slide-left" style="--x:120;--y:100;--fs:214;--lh:188.32">LET’S BUILD</h2>
+      <!-- M30 · nápis vyplněný fotkou -->
+      <p class="a t hv nw yours" data-r="slide-right" data-d="0.15" data-bg-speed="0.6" style="--x:120;--y:278;--w:1198;--h:289;--fs:340;--lh:289">YOURS</p>
+
+      <!-- Kontaktní formulář (podle knihovní komponenty Web/Section/Contact Form) -->
+      <p class="a t ar ls2 nw center trim" data-r="rise" style="--x:0;--y:647;--w:1440;--fs:32;--lh:45">Tell us about your space.</p>
+      <p class="a t nw center c-lg trim" data-r="rise" style="--x:0;--y:704;--w:1440;--fs:24;--lh:32">We reply within 24 hours.</p>
+      <div class="a contact__box" data-r="pop" style="--x:120;--y:789;--w:1200">
+        <form class="form" novalidate>
+          <div class="form__row">
+            <div class="field"><label for="f-first">First name<em>*</em></label><input id="f-first" name="first_name" type="text" placeholder="Type" autocomplete="given-name"></div>
+            <div class="field"><label for="f-last">Last name<em>*</em></label><input id="f-last" name="last_name" type="text" placeholder="Type" autocomplete="family-name"></div>
+          </div>
+          <div class="field"><label for="f-email">Email<em>*</em></label><input id="f-email" name="email" type="email" placeholder="Company emails only" autocomplete="email"></div>
+          <div class="form__row">
+            <div class="field"><label for="f-source">How did you find us<em>*</em></label>
+              <select id="f-source" name="source" required>
+                <option value="" selected disabled hidden>Please Select</option>
+                <option>Google</option><option>LinkedIn</option><option>Recommendation</option><option>Event</option><option>Other</option>
+              </select></div>
+            <div class="field"><label for="f-budget">Budget<em>*</em></label>
+              <select id="f-budget" name="budget" required>
+                <option value="" selected disabled hidden>Please Select</option>
+                <option>Under $50k</option><option>$50k – $150k</option><option>$150k – $500k</option><option>$500k+</option>
+              </select></div>
+          </div>
+          <div class="field"><label for="f-msg">Message<em>*</em></label><textarea id="f-msg" name="message" placeholder="Type"></textarea></div>
+          <button class="btn form__submit" type="submit"><span>Submit</span></button>
+          <p class="form__legal">By clicking the "send" button, I agree to the collection and processing of my personal data as described in the Privacy Policy.</p>
+        </form>
+      </div>
+
+      <h2 class="a t ar nw" data-r="words" style="--x:120;--y:1440;--fs:48;--lh:60">More projects</h2>
+      <a class="a project" href="#" data-r="pop" style="--x:120;--y:1530;--w:389">
+        <span class="project__media"><img src="/yord/project_pages_v2/assets/img/m32.webp" alt="" loading="lazy"></span>
+        <p class="t ar nw project__title" style="--fs:24;--lh:30;margin-top:calc(20 * var(--u))">Sculpt, Scan, Share</p>
+        <p class="t nw c-lg pre" style="--fs:15;--lh:22;margin-top:calc(4 * var(--u))">Skoda  ·  Interactive LED Wall</p>
+      </a>
+      <a class="a project" href="#" data-r="pop" style="--x:526;--y:1530;--w:389">
+        <span class="project__media"><img src="/yord/project_pages_v2/assets/img/m33.webp" alt="" loading="lazy"></span>
+        <p class="t ar nw project__title" style="--fs:24;--lh:30;margin-top:calc(20 * var(--u))">Urban Visualisation</p>
+        <p class="t nw c-lg pre" style="--fs:15;--lh:22;margin-top:calc(4 * var(--u))">STC  ·  Mixed reality experience</p>
+      </a>
+      <a class="a project" href="#" data-r="pop" style="--x:932;--y:1530;--w:389">
+        <span class="project__media"><img src="/yord/project_pages_v2/assets/img/m34.webp" alt="" loading="lazy"></span>
+        <p class="t ar nw project__title" style="--fs:24;--lh:30;margin-top:calc(20 * var(--u))">Become the Innovator</p>
+        <p class="t nw c-lg pre" style="--fs:15;--lh:22;margin-top:calc(4 * var(--u))">KOREK  ·  Virtual reality</p>
+      </a>
+    </div>
+  </section>
+
+</main>
+<script src="/yord/project_pages_v2/media.js?v=1"></script>
+<script src="/yord/project_pages_v2/main.js?v=2"></script>
+</body>
+</html>
